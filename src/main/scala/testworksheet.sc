@@ -1,0 +1,1 @@
+type IntFun = Int => Int
